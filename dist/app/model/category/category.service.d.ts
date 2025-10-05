@@ -1,11 +1,11 @@
 import type { ICategory } from "./category.interface.js";
 export declare const categoryService: {
-    createCategoryServie: (payLoad: ICategory) => Promise<import("mongoose").Document<unknown, {}, ICategory, {}, {}> & ICategory & {
+    createCategoryService: (payLoad: ICategory) => Promise<import("mongoose").Document<unknown, {}, ICategory, {}, {}> & ICategory & {
         _id: import("mongoose").Types.ObjectId;
     } & {
         __v: number;
     }>;
-    getAllCategroyService: () => Promise<(import("mongoose").Document<unknown, {}, ICategory, {}, {}> & ICategory & {
+    getAllCategoryService: () => Promise<(import("mongoose").Document<unknown, {}, ICategory, {}, {}> & ICategory & {
         _id: import("mongoose").Types.ObjectId;
     } & {
         __v: number;

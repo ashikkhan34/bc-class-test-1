@@ -1,5 +1,11 @@
 import { userModel } from "./user.model.js";
-const createUserServece = async (payLoad) => {
+const createUserService = async (payLoad) => {
+    const existingUser = await userModel.findOne({ id: payLoad.id });
+    if (existingUser) {
+        const err = new Error("user with this ID already exists");
+        err.code = 409;
+        throw err;
+    }
     return await userModel.create(payLoad);
 };
 const getAllUerService = async () => {
@@ -15,7 +21,7 @@ const deleteUserService = async (id) => {
     return await userModel.findByIdAndDelete(id);
 };
 export const userService = {
-    createUserServece,
+    createUserService,
     getAllUerService,
     getAUerService,
     updateUserService,

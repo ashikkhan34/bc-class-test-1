@@ -1,6 +1,6 @@
 import type { IUser } from "./user.interface.js";
 export declare const userService: {
-    createUserServece: (payLoad: IUser) => Promise<import("mongoose").Document<unknown, {}, IUser, {}, {}> & IUser & {
+    createUserService: (payLoad: IUser) => Promise<import("mongoose").Document<unknown, {}, IUser, {}, {}> & IUser & {
         _id: import("mongoose").Types.ObjectId;
     } & {
         __v: number;

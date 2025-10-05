@@ -2,11 +2,17 @@ import type { ICategory } from "./category.interface.js"
 import { categoryModel } from "./category.model.js"
 
 
-const createCategoryServie = async (payLoad:ICategory) => {
+const createCategoryService = async (payLoad:ICategory) => {
+    const existingCategory = await categoryModel.findOne({ id: payLoad.id });
+  if (existingCategory) {
+    const err: any = new Error("category with this ID already exists");
+    err.code = 409;
+    throw err;
+  }
     return await categoryModel.create(payLoad)
 }
 
-const getAllCategroyService = async () => {
+const getAllCategoryService = async () => {
     return await categoryModel.find()
 }
 
@@ -27,8 +33,8 @@ const deleteCategoryService = async (id:any) => {
 }
 
 export const categoryService = {
-    createCategoryServie,
-    getAllCategroyService,
+    createCategoryService,
+    getAllCategoryService,
     getACategoryService,
     updateCategoryService,
     deleteCategoryService

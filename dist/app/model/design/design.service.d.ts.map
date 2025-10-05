@@ -1,1 +1,1 @@
-{"version":3,"file":"design.service.d.ts","sourceRoot":"","sources":["../../../../src/app/model/design/design.service.ts"],"names":[],"mappings":""}
+{"version":3,"file":"design.service.d.ts","sourceRoot":"","sources":["../../../../src/app/model/design/design.service.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,OAAO,EAAE,MAAM,uBAAuB,CAAC;AAiCrD,eAAO,MAAM,aAAa;mCA9BkB,OAAO;;;;;;;;;;4BAcd,GAAG;;;;;8BAID,GAAG,WAAW,OAAO,CAAC,OAAO,CAAC;;;;;8BAQ9B,GAAG;;;;;CAUzC,CAAC"}

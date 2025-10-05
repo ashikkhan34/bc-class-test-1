@@ -1,7 +1,7 @@
 import { userService } from "./user.service.js";
 const createUserController = async (req, res) => {
     try {
-        const users = await userService.createUserServece(req.body);
+        const users = await userService.createUserService(req.body);
         res.status(201).json({
             success: true,
             message: 'user data created',

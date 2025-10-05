@@ -5,7 +5,7 @@ import { categoryService } from "./category.service.js";
 
 const createCategoryController = async (req:Request , res:Response) => {
     try{
-        const category = await categoryService.createCategoryServie(req.body)
+        const category = await categoryService.createCategoryService(req.body)
         res.status(201).json({
             message: 'category data create',
             success: true,
@@ -18,7 +18,7 @@ const createCategoryController = async (req:Request , res:Response) => {
 
 const getAllCategoryController = async (req:Request , res:Response) => {
     try{
-        const category = await categoryService.getAllCategroyService()
+        const category = await categoryService.getAllCategoryService()
         res.status(201).json({
             message: 'get all category data',
             success: true,
@@ -83,7 +83,7 @@ const deleteCategoryController = async (req:Request , res:Response) => {
         const category = await categoryService.deleteCategoryService(id)
         if(!category) return res.status(404).json({message:'category data not found', success: false})
         res.status(201).json({
-            message: 'update a category data',
+            message: 'delete category data',
             success: true,
             data:category
         })
